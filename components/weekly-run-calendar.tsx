@@ -185,7 +185,7 @@ export function WeeklyRunCalendar() {
                     disabled={day.isPastSlot}
                     onClick={() => toggle(day.date)}
                   >
-                    {picked ? "고름" : "고르기"}
+                    {picked ? "뛰자!" : "뛸까?"}
                   </Button>
                 </CardFooter>
               </Card>
